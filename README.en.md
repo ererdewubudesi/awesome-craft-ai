@@ -2,7 +2,7 @@
 
 # 🧶 Awesome Craft AI
 
-Papers on AI in crochet, embroidery, sewing and origami. Some researchers put models to the test with a ball of yarn. Others want the hook to remember what they just stitched.
+A collection of papers on AI and crafts, covering evaluation and applications.
 
 [**Evaluation** · 8 papers](#evaluation)　|　[**Applications** · 4 papers](#applications)　|　Updated 13 December 2026
 
