@@ -6,19 +6,6 @@ Papers on AI in crochet, embroidery, sewing and origami. Some researchers put mo
 
 [**Evaluation** · 8 papers](#evaluation)　|　[**Applications** · 4 papers](#applications)　|　Updated 13 December 2026
 
-<details>
-<summary><strong>The pattern says the stitch count stays the same. Why does the swatch keep getting narrower?</strong> See what happened when someone tried it.</summary>
-
-**The model remembered to say “turn” but forgot that turning reverses the order of the stitches.**
-
-Row one begins with three double crochets and ends with just one. Turn the work and that lone double crochet comes first, followed by a chain space.
-
-Row two tells you to work a stitch around each of the next three posts. To reach the second and third, you have to pass over the chain space. When the pattern tells you to skip a chain space a little later, you end up missing another stitch along the way. Each row comes out shorter than the last.
-
-From the *Alternating Swatch* in FoundationChain. [Follow the stitches in the paper](https://arxiv.org/html/2611.10740v1#A5.SS2.SSS0.Px2)
-
-</details>
-
 ## Evaluation
 
 | Paper | Venue | At a glance | Resources |
