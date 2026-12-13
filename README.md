@@ -1,4 +1,6 @@
-# 🧶 手作与 AI · Awesome Craft AI
+<p align="right"><a href="./README.en.md"><strong>English</strong></a></p>
+
+# 🧶 手作与 AI
 
 收集钩针、刺绣、缝纫和折纸里的 AI 论文。有人拿手工考模型，也有人想让钩针自己记住刚才钩了什么。
 
@@ -13,46 +15,46 @@
 
 可第二行一上来就要绕着三根长针的针柱各钩一针。为了找到后两根，就得跨过那个空隙。后面再按图解跳过一个空隙，又会漏掉一针。这样一行行钩下去，织片就越来越窄了。
 
-出自 FoundationChain 的 *Alternating Swatch*。[看作者逐针拆解](https://arxiv.org/html/2611.10740v1#A5.SS2.SSS0.Px2)
+出自 FoundationChain 的交替针法小样。[看作者逐针拆解](https://arxiv.org/html/2611.10740v1#A5.SS2.SSS0.Px2)
 
 </details>
 
 ## 评测
 
 - 在 **CrochetBench** 的看图写图解任务里，Gemini 认出了带流苏的七角星，按它写的钩法渲染出来的却是个圆。<br>
-  `ACL 2026` · [CrochetBench: Can Vision-Language Models Move from Describing to Doing in Crochet Domain?](https://aclanthology.org/2026.acl-long.604/) · [看图 2](https://aclanthology.org/2026.acl-long.604.pdf#page=8) · [代码](https://github.com/Peiyu-Georgia-Li/crochetBench) · [数据](https://huggingface.co/datasets/peiyugeorgia/CrochetBench)
+  `ACL 2026` · [CrochetBench：视觉语言模型能描述钩织作品，也能写出可执行的钩法吗？](https://aclanthology.org/2026.acl-long.604/) · [看图 2](https://aclanthology.org/2026.acl-long.604.pdf#page=8) · [代码](https://github.com/Peiyu-Georgia-Li/crochetBench) · [数据](https://huggingface.co/datasets/peiyugeorgia/CrochetBench)
 
 - **FoundationChain** 的作者花了约 60 小时，照着四个模型生成的 40 份图解逐一试钩，只有 **4 份**没查出错误。<br>
-  `arXiv 2026 预印本` · [Evaluating Physically Grounded Procedural Reasoning in VLMs through Real-World Execution: Crochet as a Testbed](https://arxiv.org/abs/2611.10740) · [看实物对照](https://arxiv.org/html/2611.10740v1#S0.F1)
+  `arXiv 2026 预印本` · [从图解到实物：用钩针编织评测视觉语言模型的过程推理能力](https://arxiv.org/abs/2611.10740) · [看实物对照](https://arxiv.org/html/2611.10740v1#S0.F1)
 
 - 要从一张织片照片里**数出下一行能钩多少针**，研究者先教模型分清纱线、孔洞和背景。<br>
-  `IPTA 2025` · [Next-Stitch Counting in Crochet Swatches via Multi-Class Semantic Segmentation](https://ieeexplore.ieee.org/document/11222015/)
+  `IPTA 2025` · [基于多类语义分割的钩织小样下一行针数估计](https://ieeexplore.ieee.org/document/11222015/)
 
 - 在 **OrigamiTrace** 里，模型既要试着自己看图折纸，也要试着只靠人的讲解来折，没听懂还可以追问。<br>
-  `NeurIPS 2026 · Evaluations and Datasets` · [Origami as a Real-Image Benchmark for Procedural State-Transition Reasoning](https://arxiv.org/abs/2611.36124) · [翻看逐步实拍](https://tohoku-nlp.github.io/OrigamiTrace/)
+  `NeurIPS 2026 · 评测与数据集赛道` · [用折纸实拍图评测多步骤操作中的状态转换推理](https://arxiv.org/abs/2611.36124) · [翻看逐步实拍](https://tohoku-nlp.github.io/OrigamiTrace/)
 
 - **同一件衬衫**可以有好几种缝合顺序，作者用树状图记录每一步拼了哪几块布，给 AI 写的教程打分时也允许多种正确答案。<br>
-  `EMNLP 2025` · [Evaluating Spatiotemporal Consistency in Automatically Generated Sewing Instructions](https://aclanthology.org/2025.emnlp-main.934/) · [看两种缝法](https://aclanthology.org/2025.emnlp-main.934.pdf#page=14)
+  `EMNLP 2025` · [如何评测自动生成的缝纫说明在时间和空间上的一致性](https://aclanthology.org/2025.emnlp-main.934/) · [看两种缝法](https://aclanthology.org/2025.emnlp-main.934.pdf#page=14)
 
 - 把服装草图交给 **ChatGarment**，再让它把袖子改短一点，就能对照着看纸样和三维试穿效果有哪些变化。<br>
-  `CVPR 2025` · [ChatGarment: Garment Estimation, Generation and Editing via Large Language Models](https://arxiv.org/abs/2412.17811) · [看改版前后](https://chatgarment.github.io/)
+  `CVPR 2025` · [ChatGarment：用大语言模型推断、生成和编辑服装](https://arxiv.org/abs/2412.17811) · [看改版前后](https://chatgarment.github.io/)
 
 - 八类刺绣针法中，模型最难认出的是**平铺的金银线**，难就难在绣面上细微的纹理变化。<br>
-  `Mathematics 2026` · [Deep Learning-Based Recognition and Classification of Jin Cang Embroidery Stitches](https://www.mdpi.com/2227-7390/14/8/1259)
+  `Mathematics 2026` · [基于深度学习的金苍绣针法识别与分类](https://www.mdpi.com/2227-7390/14/8/1259)
 
 - **EmbroMaster** 先给花瓣和叶子分别选针法，再生成刺绣效果图，还能只给其中一片叶子换个绣法。<br>
-  `arXiv 2026 预印本` · [EmbroMaster: Controllable Multi-Stitch Embroidery Synthesis with Craft-Aware Planning](https://arxiv.org/abs/2611.35475)
+  `arXiv 2026 预印本` · [EmbroMaster：结合工艺规划的可控多针法刺绣图像合成](https://arxiv.org/abs/2611.35475)
 
 ## 应用
 
 - **StitchFlow** 把运动传感器装进钩针，边钩边记下锁针、短针和长针，收工后就能把即兴钩出的花样整理成图解。<br>
-  `UIST 2025` · [StitchFlow: Enabling In-Situ Creative Explorations of Crochet Patterns With Stitch Tracking and Process Sharing](https://make.kaist.ac.kr/project/2025-stitchflow) · [动作数据](https://github.com/ZosiaZamoyska/StitchFlowDataset)
+  `UIST 2025` · [StitchFlow：通过针法追踪与过程分享支持边钩边设计](https://make.kaist.ac.kr/project/2025-stitchflow) · [动作数据](https://github.com/ZosiaZamoyska/StitchFlowDataset)
 
 - **CraftLink** 把示范视频整理成步骤图，一位参与者读完另一位钩友的记录，记住了怎么找到针目的顶端、从哪里入针。<br>
-  `PACM HCI · CSCW 2026` · [(De)composing Craft: An Elementary Grammar for Sharing Expertise in Craft Workflows](https://arxiv.org/abs/2506.10891) · [看使用者怎么说](https://arxiv.org/html/2506.10891v2#S6.SS4.SSS3)
+  `PACM HCI · CSCW 2026` · [拆解与重组手作过程：分享手艺经验的基本语法](https://arxiv.org/abs/2506.10891) · [看使用者怎么说](https://arxiv.org/html/2506.10891v2#S6.SS4.SSS3)
 
 - 想在起针前**先看一眼立体效果**，可以让大语言模型把文字图解译成程序，交给 CrochetPARADE 做三维预览。<br>
-  `AAAI Symposium Series 2025` · [Translation of User Crochet Patterns to CrochetPARADE Syntax Using Large Language Models](https://researchportal.hw.ac.uk/en/publications/translation-of-user-crochet-patterns-to-crochetparade-syntax-usin/) · [图解与程序对照](https://github.com/rachaelteresa/StitchSwitch)
+  `AAAI 2025 研讨会系列` · [用大语言模型将钩针图解翻译为 CrochetPARADE 语法](https://researchportal.hw.ac.uk/en/publications/translation-of-user-crochet-patterns-to-crochetparade-syntax-usin/) · [图解与程序对照](https://github.com/rachaelteresa/StitchSwitch)
 
 - **FoldingAgent** 跟着教学视频一折一折地还原动作，哪怕有一层纸被盖住了，也能在模拟器里追踪它叠在第几层。<br>
-  `SIGGRAPH Asia 2026` · [FoldingAgent: Inferring Parametric Origami Procedures from Demonstration Videos](https://arxiv.org/abs/2609.00377) · [视频与模拟同屏看](https://maya-moriya.github.io/origami-page/)
+  `SIGGRAPH Asia 2026` · [FoldingAgent：从示范视频推断参数化折纸步骤](https://arxiv.org/abs/2609.00377) · [视频与模拟同屏看](https://maya-moriya.github.io/origami-page/)
