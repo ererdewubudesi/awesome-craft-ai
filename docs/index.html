@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f9fc">
+  <title>Awesome Craft AI · Research library</title>
+  <link rel="canonical" href="https://ererdewubudesi.github.io/awesome-craft-ai/">
+  <meta property="og:title" content="Awesome Craft AI">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ererdewubudesi.github.io/awesome-craft-ai/">
+  <meta property="og:description" content="Explore research on AI and crafts, from model evaluation and datasets to applications.">
+  <meta property="og:image" content="https://ererdewubudesi.github.io/awesome-craft-ai/assets/knitting.png">
+  <meta property="og:image:alt" content="A girl knits a red scarf by a sunny window while a calico cat watches.">
+  <meta name="description" content="Browse and save research on AI and crafts. Find papers on evaluation, datasets and applications in crochet, origami, sewing and more.">
+  <link rel="icon" type="image/svg+xml" href="./assets/yarn.svg">
+  <link rel="preload" as="font" crossorigin href="./assets/stix-two.woff2" type="font/woff2">
+  <link rel="preload" as="font" crossorigin href="./assets/dm-sans.woff2" type="font/woff2">
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./snapshot.js"></script>
+  <script defer src="./library.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+<a class="skip" href="#library">Skip to papers</a>
+<header class="mast" id="top">
+  <img class="art" alt="" src="./assets/knitting.png" width="2172" height="724" fetchpriority="high">
+  <div class="wrap hero">
+    <div class="intro">
+      <div class="eyebrow"><i data-icon="yarn"></i>Research library</div>
+      <h1>Awesome Craft <span>AI<svg aria-hidden="true" viewBox="0 0 144 25" fill="none"><path d="M3 21C39 6 121 9 119 3C117-4 89 28 138 12" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></span></h1>
+      <p>A curated collection of research on AI and crafts.</p>
+      <div class="hero-actions">
+        <a class="github" href="https://github.com/ererdewubudesi/awesome-craft-ai" target="_blank" rel="noopener noreferrer"><i data-icon="github"></i>View on GitHub</a>
+        <span class="updated"><i data-icon="calendar"></i><span id="updated"></span></span>
+      </div>
+    </div>
+  </div>
+</header>
+<main id="library" class="wrap" tabindex="-1">
+  <div class="navigation">
+    <nav class="categories" aria-label="Paper category" id="categories"></nav>
+    <button class="saved" id="saved" aria-pressed="false" title="Show papers saved in this browser"><i data-icon="bookmark"></i>Saved <span class="count" id="saved-total">0</span></button>
+  </div>
+  <div class="filters" role="search">
+    <div class="search field">
+      <i data-icon="search"></i>
+      <input id="search" type="search" aria-label="Search papers, abstracts, or venues" placeholder="Search papers, abstracts, or venues…" inputmode="search" autocomplete="off" spellcheck="false" maxlength="250">
+      <span class="key" aria-hidden="true">/</span>
+      <button class="icon-btn" id="clear" aria-label="Clear search" hidden><i data-icon="close"></i></button>
+    </div>
+    <div class="select field">
+      <i data-icon="filter"></i>
+      <select id="craft" aria-label="Filter by craft"><option value="">All crafts</option></select>
+      <i data-icon="down"></i>
+    </div>
+    <div class="select field years">
+      <i data-icon="calendar"></i>
+      <select id="year" aria-label="Filter by publication year"><option value="">All years</option></select>
+      <i data-icon="down"></i>
+    </div>
+    <div class="views" role="group" aria-label="Layout">
+      <button id="grid" class="icon-btn" aria-pressed="true" aria-label="Card view" title="Card view"><i data-icon="grid"></i></button>
+      <button id="list" class="icon-btn" aria-pressed="false" aria-label="List view" title="List view"><i data-icon="list"></i></button>
+    </div>
+  </div>
+  <div class="results-meta" id="meta" hidden>
+    <span id="total"></span><button class="reset" id="reset">Clear filters</button>
+  </div>
+  <section id="papers" aria-label="Research papers"></section>
+  <section id="empty" class="empty" hidden>
+    <i data-icon="search"></i><h2></h2><p></p>
+    <button class="primary" id="browse">Browse all papers</button>
+  </section>
+  <noscript><p>Enable JavaScript to filter this library, or <a href="https://github.com/ererdewubudesi/awesome-craft-ai">read the paper list on GitHub</a>.</p></noscript>
+  <div class="bottom"><a href="#top" class="back">Back to top</a></div>
+</main>
+<footer><div class="wrap foot">
+  <span>Awesome Craft AI <span class="divider">/</span> <a target="_blank" rel="noopener noreferrer" href="https://github.com/ererdewubudesi/awesome-craft-ai">GitHub</a></span>
+  <span id="sync">Papers from the weekly reading list</span>
+</div></footer>
+<dialog id="reader" aria-labelledby="read-title">
+  <div class="read-shell">
+    <div class="read-bar">
+      <span id="position"></span>
+      <button class="icon-btn" id="dismiss" aria-label="Close abstract" title="Close (Esc)"><i data-icon="close"></i></button>
+    </div>
+    <article id="read-body" tabindex="0">
+      <div class="metadata" id="read-tags"></div>
+      <h2 id="read-title"></h2>
+      <div class="venue" id="read-venue"></div>
+      <h3>Abstract</h3>
+      <p id="abstract"></p>
+      <div class="read-actions">
+        <a class="primary" id="source" target="_blank" rel="noopener noreferrer"><i data-icon="file"></i>Read paper</a>
+        <button id="read-save"></button>
+        <button id="copy"><i data-icon="link"></i>Copy link</button>
+      </div>
+    </article>
+    <div class="read-nav"><button id="prev">Previous paper</button><button id="next">Next paper</button></div>
+  </div>
+</dialog>
+<div class="sr" aria-live="polite" id="announcer"></div>
+<div class="toast" id="toast" role="status" hidden></div>
+</body>
+</html>
