@@ -1,4 +1,4 @@
-<p align="right"><a href="./README.md"><strong>简体中文</strong></a></p>
+<p align="right"><a name="craft-readme"></a><a href="https://github.com/ererdewubudesi/awesome-craft-ai#craft-readme"><strong>简体中文</strong></a></p>
 
 # 🧶 Awesome Craft AI
 
