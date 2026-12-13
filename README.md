@@ -6,7 +6,7 @@ A collection of papers on AI and crafts, covering evaluation, datasets and appli
 
 ## Evaluation
 
-| Craft | Paper | Venue | Abstract (paraphrased) |
+| Craft | Paper | Venue | Abstract |
 | :---: | :--- | :---: | :--- |
 | Crochet | [CrochetBench: Can Vision-Language Models Move from Describing to Doing in Crochet Domain?](https://aclanthology.org/2026.acl-long.604/) | `ACL 2026` | CrochetBench tests whether multimodal language models can turn their understanding of crochet into working instructions. Models identify stitches, match instructions to crochet structures, and translate written patterns or images into CrochetPARADE programs. The benchmark checks program structure and runs the code to assess what it produces. Scores drop sharply when success depends on execution rather than resemblance to a reference. The results point to difficulties in tracking dependencies across distant steps and planning how stitches form a three-dimensional object. |
 | Crochet | [Evaluating Physically Grounded Procedural Reasoning in VLMs through Real-World Execution: Crochet as a Testbed](https://arxiv.org/abs/2611.10740) | `arXiv 2026 preprint` | FoundationChain asks vision-language models to infer how a crocheted object was made from a single photograph and write a pattern that reproduces it. The researcher followed 40 patterns from four models by hand. Only four patterns were free of errors. Making the objects exposed mistakes that automated checks missed and showed how errors in visual interpretation, geometric reasoning and the sequence of operations affected the finished pieces. |
@@ -26,7 +26,7 @@ A collection of papers on AI and crafts, covering evaluation, datasets and appli
 
 ## Datasets
 
-| Craft | Paper | Venue | Abstract (paraphrased) |
+| Craft | Paper | Venue | Abstract |
 | :---: | :--- | :---: | :--- |
 | Sewing | [StitchingNet-Seg: a semantic segmentation dataset of industrial sewing stitch defects](https://www.nature.com/articles/s41597-026-08496-2) | `Scientific Data 2026` | StitchingNet-Seg adds pixel masks to 10,836 images from StitchingNet, covering eleven fabrics, seven defect types and normal stitching. To validate the annotations for training defect segmentation models, the authors tested convolutional networks and vision transformers. Both could learn to segment many annotated regions, though defects involving subtle changes in thread tension or three-dimensional fabric deformation remained difficult to localize. |
 | Patternmaking | [GarmentCodeData: A Dataset of 3D Made-to-Measure Garments With Sewing Patterns](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/7721_ECCV_2024_paper.php) | `ECCV 2024` | GarmentCodeData pairs flat sewing patterns with fitted 3D garments in 115,000 synthetic samples for research on virtual fitting, garment generation and reconstruction. The authors developed a pipeline that measures digital bodies, creates patterns to fit them and simulates how the sewn fabric drapes. The collection spans three fabrics and a range of designs, including shirts, dresses and trousers, fitted to both a reference body and a variety of sampled body shapes. |
@@ -34,7 +34,7 @@ A collection of papers on AI and crafts, covering evaluation, datasets and appli
 
 ## Applications
 
-| Craft | Paper | Venue | Abstract (paraphrased) |
+| Craft | Paper | Venue | Abstract |
 | :---: | :--- | :---: | :--- |
 | Crochet | [StitchFlow: Enabling In-Situ Creative Explorations of Crochet Patterns With Stitch Tracking and Process Sharing](https://make.kaist.ac.kr/project/2025-stitchflow) | `UIST 2025` | Writing down stitches and tracking progress can interrupt improvisation in crochet. StitchFlow records stitch sequences automatically by sensing hand movements. A graphical interface lets crocheters inspect, edit and combine designs, then share them as written instructions, stitch charts or interactive diagrams. In a study with eight crocheters, participants were able to stay immersed in their work, explore variations and share their designs more easily. |
 | Crochet | [AmiGo: Computational Design of Amigurumi Crochet Patterns](https://arxiv.org/abs/2211.01178) | `ACM SCF 2022` | AmiGo generates patterns for stuffed crochet figures from 3D shapes. The user selects a starting point on a closed triangle mesh. The algorithm divides the shape into parts that can be crocheted, represents stitch positions and connections as a graph, and converts that graph into instructions. The parts are joined during crocheting without a separate sewing step. Examples show how the finished, stuffed figures approximate a range of input shapes. |
