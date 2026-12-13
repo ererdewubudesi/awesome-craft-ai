@@ -1,6 +1,6 @@
 # 手作与 AI · Awesome Craft AI
 
-[评测](#评测) · [识别与理解](#识别与理解) · [设计与生成](#设计与生成) · [表示与仿真](#表示与仿真) · [教学与人机协作](#教学与人机协作)
+[评测](#评测)（8 篇） · [应用](#应用)（4 篇）
 
 ## 评测
 
@@ -16,15 +16,11 @@
 - [Evaluating Spatiotemporal Consistency in Automatically Generated Sewing Instructions](https://aclanthology.org/2025.emnlp-main.934/) · `EMNLP 2025`<br>
   把模型生成的缝纫步骤和参考步骤分别转成树，比较每一步用到的裁片和缝合顺序。
 
-## 识别与理解
-
 - [Next-Stitch Counting in Crochet Swatches via Multi-Class Semantic Segmentation](https://ieeexplore.ieee.org/document/11222015/) · `IPTA 2025`<br>
   从一张钩织小样照片中区分纱线、孔洞和背景，据此估算接下来可以钩多少针。
 
 - [Deep Learning-Based Recognition and Classification of Jin Cang Embroidery Stitches](https://www.mdpi.com/2227-7390/14/8/1259) · `Mathematics 2026`<br>
   基于 3,050 张刺绣图像训练轻量级检测模型，在绣面上定位并区分八种针法。
-
-## 设计与生成
 
 - [**EmbroMaster**: Controllable Multi-Stitch Embroidery Synthesis with Craft-Aware Planning](https://arxiv.org/abs/2611.35475) · `arXiv 2026 预印本`<br>
   根据平面图案和用户要求为各区域分配刺绣针法，生成绣面效果图，并支持局部更换针法。
@@ -32,15 +28,13 @@
 - [**ChatGarment**: Garment Estimation, Generation and Editing via Large Language Models](https://arxiv.org/abs/2412.17811) · `CVPR 2025`<br>
   从照片、草图或文字描述生成服装纸样，支持通过对话修改款式并预览三维试穿效果。
 
-## 表示与仿真
+## 应用
 
 - [**FoldingAgent**: Inferring Parametric Origami Procedures from Demonstration Videos](https://arxiv.org/abs/2609.00377) · `SIGGRAPH Asia 2026`<br>
   从折纸教学视频中还原可执行的折叠步骤，用几何模拟器追踪折痕和纸层的叠放顺序。
 
 - [Translation of User Crochet Patterns to CrochetPARADE Syntax Using Large Language Models](https://researchportal.hw.ac.uk/en/publications/translation-of-user-crochet-patterns-to-crochetparade-syntax-usin/) · `AAAI Symposium Series 2025`<br>
   用大语言模型把手作者写的钩针图解翻译成可用于三维预览的 CrochetPARADE 程序，比较少样本提示与微调的效果。
-
-## 教学与人机协作
 
 - [(De)composing Craft: An Elementary Grammar for Sharing Expertise in Craft Workflows](https://arxiv.org/abs/2506.10891) · `PACM HCI · CSCW 2026`<br>
   **CraftLink** 用多模态大模型分析手作示范视频，记录熟练手作者如何根据材料和现场情况临时调整做法。
