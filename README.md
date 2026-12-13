@@ -1,4 +1,4 @@
-<p align="right"><a name="craft-readme"></a><a href="https://github.com/ererdewubudesi/awesome-craft-ai/tree/en#craft-readme"><strong>English</strong></a></p>
+<p align="right"><a name="craft-readme"></a><a href="https://github.com/ererdewubudesi/awesome-craft-ai/tree/main/en#craft-readme"><strong>English</strong></a></p>
 
 # 🧶 手作与 AI
 
