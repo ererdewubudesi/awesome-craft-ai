@@ -1,6 +1,10 @@
+[![Open the Awesome Craft AI reading site. A girl knits a red scarf by the sea with a calico cat beside her.](docs/assets/knitting.png)](https://ererdewubudesi.github.io/awesome-craft-ai/)
+
 # 🧶 Awesome Craft AI
 
 A collection of papers on AI and crafts, covering evaluation, datasets and applications.
+
+[**Browse the interactive library →**](https://ererdewubudesi.github.io/awesome-craft-ai/)　Search papers, filter by craft or year, and save papers in your browser.
 
 [**Evaluation** · 15 papers](#evaluation)　|　[**Datasets** · 3 papers](#datasets)　|　[**Applications** · 12 papers](#applications)　|　Updated 13 December 2026
 
